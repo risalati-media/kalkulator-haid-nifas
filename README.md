@@ -2,15 +2,18 @@
 
 # Kalkulator Haid dan Nifas
 
-**Aplikasi Android untuk menghitung haid, nifas, dan istihadhah menurut madzhab Syafi'i.**
+**Aplikasi Android dan iPhone untuk menghitung haid, nifas, dan istihadhah menurut madzhab Syafi'i.**
 Pendamping buku *Risalati fil Haidh wan Nifas* · Risalati Media
 
 </div>
 
 ---
 
-### 📲 [Unduh aplikasinya (gratis)](https://github.com/risalati-media/kalkulator-haid-nifas/releases/latest)
+### 📲 [Unduh untuk Android (gratis)](https://github.com/risalati-media/kalkulator-haid-nifas/releases/latest)
 Buka link, lalu ketuk file berakhiran **`.apk`** di bagian *Assets*. Cara memasang ada di bawah.
+
+### 🍏 [Buka untuk iPhone / iPad (gratis)](https://risalati-media.github.io/kalkulator-haid-nifas/)
+Buka link di **Safari**, ketuk **Bagikan**, lalu **Tambahkan ke Layar Utama**. Tanpa App Store.
 
 ### 📖 [Pesan buku Risalati + Premium](https://forms.gle/ixKz4Qhnyr1y1g6KA)
 Buku dikirim ke rumah. Kode Premium aplikasi langsung dikirim lewat WhatsApp begitu pembayaran diterima,
@@ -24,19 +27,24 @@ Tanpa buku. Kode aktivasi dikirim lewat WhatsApp setelah pembayaran dicek.
 ## Fitur
 
 **Gratis**
-- Kalkulator haid dan nifas, penyempurna suci, dan titik mandi wajib
-- Kalender darah harian
+- Kalkulator haid dan nifas (haid normal, darah fasad) dengan titik mandi wajib
+- Kalender darah harian dan pengingat
 - Qadha shalat dan puasa Ramadhan
-- Tanya jawab seputar haid & nifas (tanpa internet) dan kaidah fikih
+- Tanya jawab seputar haid, nifas & istihadhah (tanpa internet), kaidah fikih, dan cadangan data
+- Coba rincian istihadhah gratis 1 kali
 
-**Premium**
-- Rincian istihadhah: tamyiz, adat, daur, mutahayyirah
-- Daftar qadha shalat dan puasa untuk istihadhah
-- Cadangan dan pemulihan data
+**Premium** (semua fitur gratis, ditambah)
+- Hukum darahmu saat ini di Beranda: haid, istihadhah, ragu, nifas, atau suci
+- Rincian semua kasus istihadhah: penyempurna suci, taqatthu', tamyiz, adat, sehari semalam, mutahayyirah
+- Kalender visual hasil: hari ke-, Masehi, dan Hijriah
+- Daftar qadha shalat dan puasa untuk istihadhah, langsung tersimpan ke catatan qadha
+- Bagikan hasil lengkap (teks dan gambar dengan tabel hari) untuk konsultasi
 
 Satu kode untuk satu HP. Aktivasi butuh internet sekali saja; sesudahnya aplikasi bisa dipakai tanpa internet.
 
 ## Cara memasang
+
+### Android
 
 1. Unduh file `.apk` dari link di atas.
 2. Buka file itu dari notifikasi unduhan, atau dari aplikasi **File/Berkas** → folder **Download**.
@@ -47,6 +55,14 @@ Satu kode untuk satu HP. Aktivasi butuh internet sekali saja; sesudahnya aplikas
 Butuh Android 6 atau yang lebih baru.
 
 **Memperbarui:** unduh APK terbaru dari link yang sama, lalu pasang seperti biasa. Tidak perlu menghapus aplikasi lama; catatanmu tetap aman.
+
+### iPhone / iPad
+
+1. Buka [risalati-media.github.io/kalkulator-haid-nifas](https://risalati-media.github.io/kalkulator-haid-nifas/) di **Safari**.
+2. Ketuk tombol **Bagikan** (kotak dengan panah ke atas), pilih **Tambahkan ke Layar Utama**, lalu **Tambah**.
+3. Buka aplikasi dari ikon barunya. Setelah dibuka sekali, aplikasi bisa dipakai tanpa internet dan diperbarui sendiri.
+
+Di iPhone, pengingat tampil di dalam aplikasi (bukan notifikasi). Catatan di iPhone terpisah dari HP Android; pindahkan dengan kode cadangan di Pengaturan → Data.
 
 ## Penulis
 
