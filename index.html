@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fdf7f8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1a1015" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <!-- versi PWA untuk iPhone (8 Des 2026): dipasang dari Safari → Bagikan → Tambahkan ke Layar Utama -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Haid & Nifas" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="description" content="Kalkulator haid, nifas, dan istihadhah madzhab Syafi'i. Pendamping buku Risalati fil Haidh wan Nifas." />
+    <title>Kalkulator Haid dan Nifas</title>
+    <script>
+      // tema & latar dipasang sebelum CSS/JS dimuat, agar mode gelap tidak berkedip terang saat dibuka
+      try {
+        var s = localStorage.getItem('tema');
+        var g = s === 'gelap' || (s === 'otomatis' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        var h = document.documentElement;
+        h.dataset.tema = g ? 'gelap' : 'terang';
+        h.style.colorScheme = g ? 'dark' : 'light';
+        // latar awal mengikuti tema warna (lihat WARNA_TEMA di src/lib/storage.ts)
+        var w = localStorage.getItem('warna') || 'pink';
+        var L = { hijau: ['#fbf8f1', '#0f1813'], pink: ['#fdf7f8', '#1a1015'], lavender: ['#f9f8fd', '#14121c'], biru: ['#f6f9fb', '#0f151b'], mocha: ['#fbf7f2', '#18130f'], kaca: ['#eef1f7', '#0b0d14'] }[w] || ['#fdf7f8', '#1a1015'];
+        if (w !== 'hijau') h.dataset.warna = w;
+        h.style.background = g ? L[1] : L[0];
+        var k = Number(localStorage.getItem('skalaFont'));
+        if (k >= 0.7 && k <= 1.5) h.style.setProperty('--skala-font', String(k));
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-Dr7S-BKh.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bk_gY36M.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
