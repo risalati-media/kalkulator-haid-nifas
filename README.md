@@ -39,6 +39,9 @@ Tanpa buku. Kode aktivasi dikirim lewat WhatsApp setelah pembayaran dicek.
 - Kalender visual hasil: hari ke-, Masehi, dan Hijriah
 - Daftar qadha shalat dan puasa untuk istihadhah, langsung tersimpan ke catatan qadha
 - Bagikan hasil lengkap (teks dan gambar dengan tabel hari) untuk konsultasi
+- Pengingat mandi wajib untuk kasus istihadhah
+- Foto sendiri di Beranda
+- Pilihan warna tema: hijau, lavender, biru, mocha, dan kaca
 
 Satu kode untuk satu HP. Aktivasi butuh internet sekali saja; sesudahnya aplikasi bisa dipakai tanpa internet.
 
