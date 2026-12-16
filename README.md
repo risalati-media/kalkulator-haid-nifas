@@ -9,10 +9,10 @@ Pendamping buku *Risalati fil Haidh wan Nifas* · Risalati Media
 
 ---
 
-### 📲 [Unduh untuk Android (gratis)](https://github.com/risalati-media/kalkulator-haid-nifas/releases/latest)
+### 📲 [Unduh untuk Android](https://github.com/risalati-media/kalkulator-haid-nifas/releases/latest)
 Buka link, lalu ketuk file berakhiran **`.apk`** di bagian *Assets*. Cara memasang ada di bawah.
 
-### 🍏 [Buka untuk iPhone / iPad (gratis)](https://risalati-media.github.io/kalkulator-haid-nifas/)
+### 🍏 [Buka untuk iPhone / iPad](https://risalati-media.github.io/kalkulator-haid-nifas/)
 Buka link di **Safari**, ketuk **Bagikan**, lalu **Tambahkan ke Layar Utama**. Tanpa App Store.
 
 ### 📖 [Pesan buku Risalati + Premium](https://forms.gle/ixKz4Qhnyr1y1g6KA)
@@ -27,19 +27,21 @@ Tanpa buku. Kode aktivasi dikirim lewat WhatsApp setelah pembayaran dicek.
 ## Fitur
 
 **Gratis**
-- Kalkulator haid dan nifas (haid normal, darah fasad) dengan titik mandi wajib
-- Kalender darah harian dan pengingat
-- Qadha shalat dan puasa Ramadhan
-- Tanya jawab seputar haid, nifas & istihadhah (tanpa internet), kaidah fikih, dan cadangan data
-- Coba rincian istihadhah gratis 1 kali
+- Kalender darah: catat darah keluar dan berhenti, tampilan bulanan atau setahun penuh
+- Hari ke berapa sekarang, serta batas 15 hari haid dan 60 hari nifas
+- Status & adat haid dan nifas
+- Cadangan data dan pengingat mencatat
+- Widget "Keadaanmu sekarang" di layar utama HP Android: hari ke berapa darahmu (bisa disamarkan)
 
 **Premium** (semua fitur gratis, ditambah)
 - Hukum darahmu saat ini di Beranda: haid, istihadhah, ragu, nifas, atau suci
-- Rincian semua kasus istihadhah: penyempurna suci, taqatthu', tamyiz, adat, sehari semalam, mutahayyirah
+- Widget lengkap: hukum darahmu saat ini dan sampai kapan, langsung di layar utama HP Android
+- Kalkulator haid dan nifas: haid normal, darah fasad, titik mandi wajib, dan semua kasus istihadhah (penyempurna suci, taqatthu', tamyiz, adat, sehari semalam, mutahayyirah)
 - Kalender visual hasil: hari ke-, Masehi, dan Hijriah
-- Daftar qadha shalat dan puasa untuk istihadhah, langsung tersimpan ke catatan qadha
+- Catatan qadha shalat dan puasa Ramadhan
+- Tanya jawab seputar haid, nifas & istihadhah (tanpa internet), kaidah fikih, dan contoh kasus
 - Bagikan hasil lengkap (teks dan gambar dengan tabel hari) untuk konsultasi
-- Pengingat mandi wajib untuk kasus istihadhah
+- Pengingat mandi wajib dan qadha puasa
 - Foto sendiri di Beranda
 - Pilihan warna tema: hijau, lavender, biru, mocha, dan kaca
 
