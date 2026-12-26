@@ -1,8 +1,8 @@
 // Service worker versi PWA (8 Des 2026). Dibuat otomatis saat build (vite.config.ts) dari templat ini:
 // nama simpanan dan daftar ASET diisi daftar berkas hasil build. Isinya hanya menyimpan berkas aplikasi agar bisa
 // dibuka tanpa internet. Catatan pengguna TIDAK disimpan di sini (ada di IndexedDB HP).
-const CACHE = 'khn-21dc320b11';
-const ASET = ["./apple-touch-icon.png","./assets/index-BOidn9rd.js","./assets/index-BkyioKt4.css","./assets/isi.khn","./assets/poppins-latin-400-normal-BOb3E3N0.woff","./assets/poppins-latin-400-normal-cpxAROuN.woff2","./assets/poppins-latin-500-normal-C8OXljZJ.woff2","./assets/poppins-latin-500-normal-DGXqpDMm.woff","./assets/poppins-latin-600-normal-BJdTmd5m.woff","./assets/poppins-latin-600-normal-zEkxB9Mr.woff2","./assets/poppins-latin-700-normal-BVuQR_eA.woff","./assets/poppins-latin-700-normal-Qrb0O0WB.woff2","./assets/poppins-latin-ext-400-normal-DaBSavcJ.woff","./assets/poppins-latin-ext-400-normal-by3JarPu.woff2","./assets/poppins-latin-ext-500-normal-CK-6C4Hw.woff2","./assets/poppins-latin-ext-500-normal-CgAe2rWW.woff","./assets/poppins-latin-ext-600-normal-CAhIAdZj.woff2","./assets/poppins-latin-ext-600-normal-Df5ffKXP.woff","./assets/poppins-latin-ext-700-normal-DctTR6Tg.woff","./assets/poppins-latin-ext-700-normal-cby-RkWa.woff2","./assets/uthman-taha-naskh-BwS0fiCp.ttf","./assets/web-C-b2uXcY.js","./assets/web-Da2dfxnL.js","./assets/web-DqWtVtfY.js","./assets/web-Fux3fl4q.js","./icon.png","./ikon-192.png","./ikon-512-penuh.png","./ikon-512.png","./ilustrasi-beranda.webp","./index.html","./manifest.webmanifest"];
+const CACHE = 'khn-890b72bb9e';
+const ASET = ["./apple-touch-icon.png","./assets/index-BkyioKt4.css","./assets/index-Cj24FjK3.js","./assets/isi.khn","./assets/poppins-latin-400-normal-BOb3E3N0.woff","./assets/poppins-latin-400-normal-cpxAROuN.woff2","./assets/poppins-latin-500-normal-C8OXljZJ.woff2","./assets/poppins-latin-500-normal-DGXqpDMm.woff","./assets/poppins-latin-600-normal-BJdTmd5m.woff","./assets/poppins-latin-600-normal-zEkxB9Mr.woff2","./assets/poppins-latin-700-normal-BVuQR_eA.woff","./assets/poppins-latin-700-normal-Qrb0O0WB.woff2","./assets/poppins-latin-ext-400-normal-DaBSavcJ.woff","./assets/poppins-latin-ext-400-normal-by3JarPu.woff2","./assets/poppins-latin-ext-500-normal-CK-6C4Hw.woff2","./assets/poppins-latin-ext-500-normal-CgAe2rWW.woff","./assets/poppins-latin-ext-600-normal-CAhIAdZj.woff2","./assets/poppins-latin-ext-600-normal-Df5ffKXP.woff","./assets/poppins-latin-ext-700-normal-DctTR6Tg.woff","./assets/poppins-latin-ext-700-normal-cby-RkWa.woff2","./assets/uthman-taha-naskh-BwS0fiCp.ttf","./assets/web-3fvMw_Sw.js","./assets/web-BMBFXDv8.js","./assets/web-BTAVAR9P.js","./assets/web-DU5CGPRb.js","./icon.png","./ikon-192.png","./ikon-512-penuh.png","./ikon-512.png","./ilustrasi-beranda.webp","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   // 27 Des 2026: berkas diambil langsung dari server ('reload'). Dulu index.html lama yang masih ada di simpanan peramban
@@ -20,8 +20,13 @@ self.addEventListener('activate', (e) => {
   // simpan versi sebelumnya juga: halaman yang masih terbuka dengan versi lama tetap bisa memuat berkasnya
   e.waitUntil(caches.keys().then((k) => {
     const milik = k.filter((n) => n.startsWith('khn-') && n !== CACHE);
-    return Promise.all(milik.slice(0, -1).map((n) => caches.delete(n)));
-  }).then(() => self.clients.claim()));
+    // 27 Des 2026: v1.9 pertama bisa berhenti di layar pembuka dan tidak punya jalan keluar sendiri. Halamannya dimuat ulang
+    // sekali saat perbaikannya terpasang. Tidak ditunggu di sini: pemuatan ulang itu sendiri menunggu 'activate' selesai.
+    const macet = milik[milik.length - 1] === 'khn-21dc320b11';
+    return Promise.all(milik.slice(0, -1).map((n) => caches.delete(n))).then(() => self.clients.claim()).then(() => {
+      if (macet) self.clients.matchAll({ type: 'window' }).then((l) => l.forEach((c) => c.navigate(c.url).catch(() => {})));
+    });
+  }));
 });
 
 self.addEventListener('fetch', (e) => {

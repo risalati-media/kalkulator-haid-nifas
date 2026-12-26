@@ -34,10 +34,63 @@
         if (k >= 0.7 && k <= 1.5) h.style.setProperty('--skala-font', String(k));
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="./assets/index-BOidn9rd.js"></script>
+    <script type="module" crossorigin src="./assets/index-Cj24FjK3.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BkyioKt4.css">
   </head>
   <body>
     <div id="app"></div>
+    <script>
+      // 27 Des 2026: penjaga layar pembuka. Bila aplikasi belum terbuka dalam 9 detik (data tidak dijawab iPhone, berkas gagal
+      // dimuat, atau ada galat), halaman dimuat ulang sendiri sekali, lalu bila tetap gagal tampil tombol "Muat ulang".
+      // Catatan pengguna (IndexedDB) tidak pernah disentuh di sini.
+      (function () {
+        var asli = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
+        var detik = 0, selesai = false, galat = '';
+        function catat(x) { if (!galat && x) galat = String(x.message || x).slice(0, 90); }
+        window.addEventListener('error', function (e) { catat(e.error || e.message); });
+        window.addEventListener('unhandledrejection', function (e) { catat(e.reason); });
+        function tunggu(p, ms) { return Promise.race([p, new Promise(function (ok, no) { setTimeout(function () { no(new Error('lama')); }, ms); })]); }
+        function segar() {
+          // berkas aplikasi diambil baru dari server hanya bila internet benar-benar ada, supaya tetap bisa dibuka luring
+          if (asli) { location.reload(); return; }
+          tunggu(fetch('./sw.js?segar=' + Date.now(), { cache: 'no-store' }), 6000).then(function (r) {
+            if (!r.ok) throw new Error('server');
+            return tunggu(Promise.all([
+              caches.keys().then(function (k) { return Promise.all(k.filter(function (n) { return n.indexOf('khn-') === 0; }).map(function (n) { return caches.delete(n); })); }),
+              navigator.serviceWorker.getRegistration().then(function (g) { return g && g.unregister(); })
+            ]), 4000).catch(function () {});
+          }).then(function () { location.replace('./?segar=' + Date.now()); }, function () { location.reload(); });
+        }
+        function layar() {
+          var g = document.documentElement.dataset.tema === 'gelap';
+          var d = document.createElement('div');
+          d.id = 'khn-macet'; d.setAttribute('role', 'alert');
+          d.style.cssText = 'position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px;text-align:center;font:400 16px/1.55 Poppins,system-ui,sans-serif;background:' + (g ? '#141216;color:#f1ecef' : '#fbf8f9;color:#2b2328');
+          d.innerHTML = '<b style="font-size:20px">Aplikasi belum bisa terbuka</b><span style="max-width:320px">Catatanmu tidak dihapus. Ketuk Muat ulang untuk mencoba lagi.</span><button type="button" style="min-height:48px;padding:0 28px;border:0;border-radius:24px;background:#a3466a;color:#fff;font:600 16px Poppins,system-ui,sans-serif">Muat ulang</button><span style="max-width:320px;font-size:14px;opacity:.85">Kalau masih begini, tutup aplikasinya sampai hilang dari daftar aplikasi, lalu buka lagi. Jangan hapus ikon atau aplikasinya.</span>';
+          // kode kecil supaya sebabnya terbaca dari tangkapan layar; tanpa data pengguna
+          var k = document.createElement('small'), os = (/OS (\d+[_\d]*)/.exec(navigator.userAgent) || [])[1];
+          k.style.cssText = 'max-width:320px;font-size:12px;opacity:.75;overflow-wrap:anywhere';
+          k.textContent = 'Kode: ' + (window.__khnMulai ? window.__khnTahap || 'mulai' : 'berkas') + ' · ' + (window.__khnMulai || '?') + (os ? ' · iOS ' + os.replace(/_/g, '.') : '') + (galat ? ' · ' + galat : '');
+          d.appendChild(k);
+          d.querySelector('button').onclick = function () { this.disabled = true; this.textContent = 'Memuat ulang…'; segar(); };
+          document.body.appendChild(d);
+        }
+        window.__khnMacet = function (e) {
+          if (selesai || window.__khnSiap) return;
+          catat(e);
+          selesai = true;
+          var ulang = false;
+          try { ulang = Date.now() - Number(sessionStorage.getItem('khn-ulang') || 0) > 120000; if (ulang) sessionStorage.setItem('khn-ulang', String(Date.now())); } catch (e) { ulang = false; }
+          if (ulang && window.__khnMulai) location.reload(); else layar();
+        };
+        var t = setInterval(function () {
+          if (window.__khnSiap) { clearInterval(t); return; }
+          if (document.hidden) return;
+          detik++;
+          // skrip belum jalan = mungkin masih diunduh lewat internet lambat: ditunggu lebih lama
+          if (detik >= (window.__khnMulai ? 9 : 25)) { clearInterval(t); window.__khnMacet(); }
+        }, 1000);
+      })();
+    </script>
   </body>
 </html>
