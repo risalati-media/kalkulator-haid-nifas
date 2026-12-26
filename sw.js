@@ -27,6 +27,12 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const r = e.request;
   if (r.method !== 'GET' || new URL(r.url).origin !== self.location.origin) return;
+  const jalur = new URL(r.url).pathname, akar = new URL('./', self.location.href).pathname;
+  if (r.mode === 'navigate' && jalur !== akar && jalur !== akar + 'index.html') {
+    // 27 Des 2026: halaman lain di alamat yang sama (privasi.html) diambil dari server, bukan diganti aplikasinya
+    e.respondWith(fetch(r).catch(() => caches.match('./index.html', { cacheName: CACHE, ignoreVary: true }).then((x) => x || Response.error())));
+    return;
+  }
   if (r.mode === 'navigate') {
     // halaman: dari simpanan (cepat & tanpa internet); versi baru datang lewat pembaruan service worker
     e.respondWith(caches.match('./index.html', { cacheName: CACHE, ignoreVary: true }).then((x) => x || caches.match('./index.html', { ignoreVary: true })).then((x) => x || fetch(r)));
