@@ -15,37 +15,34 @@ Buka link, lalu ketuk file berakhiran **`.apk`** di bagian *Assets*. Cara memasa
 ### 🍏 [Buka untuk iPhone / iPad](https://risalati-media.github.io/kalkulator-haid-nifas/)
 Buka link di **Safari**, ketuk **Bagikan**, lalu **Tambahkan ke Layar Utama**. Tanpa App Store.
 
-### 📖 [Pesan buku Risalati + Premium](https://forms.gle/ixKz4Qhnyr1y1g6KA)
-Buku dikirim ke rumah. Kode Premium aplikasi langsung dikirim lewat WhatsApp begitu pembayaran diterima,
-tanpa menunggu bukunya sampai. Lebih hemat daripada membeli terpisah. Bisa juga pesan buku saja.
-
-### ⭐ [Beli kode Premium saja](https://forms.gle/jfBkrofKhmHKdW4j8)
-Tanpa buku. Kode aktivasi dikirim lewat WhatsApp setelah pembayaran dicek.
+### ⭐ [Dapatkan kode aktivasi](https://risalati-media.github.io/)
+Sekali bayar, berlaku selamanya. Kode muncul di halaman pesanan dan dikirim ke emailmu.
+Buku *Risalati fil Haidh wan Nifas* bisa dipesan di halaman yang sama.
 
 ---
 
 ## Fitur
 
-**Gratis**
 - Kalender darah: catat darah keluar dan berhenti, tampilan bulanan atau setahun penuh
-- Hari ke berapa sekarang, serta batas 15 hari haid dan 60 hari nifas
-- Status & adat haid dan nifas
-- Cadangan data dan pengingat mencatat
-- Widget "Keadaanmu sekarang" di layar utama HP Android: hari ke berapa darahmu (bisa disamarkan)
-
-**Premium** (semua fitur gratis, ditambah)
 - Hukum darahmu saat ini di Beranda: haid, istihadhah, ragu, nifas, atau suci
-- Widget lengkap: hukum darahmu saat ini dan sampai kapan, langsung di layar utama HP Android
+- Widget "Keadaanmu sekarang" di layar utama HP Android: hukum darahmu, hari ke berapa, dan sampai kapan (bisa disamarkan)
 - Kalkulator haid dan nifas: haid normal, darah fasad, titik mandi wajib, dan semua kasus istihadhah (penyempurna suci, taqatthu', tamyiz, adat, sehari semalam, mutahayyirah)
 - Kalender visual hasil: hari ke-, Masehi, dan Hijriah
-- Catatan qadha shalat dan puasa Ramadhan
+- Catatan qadha shalat dan puasa Ramadhan, serta kalkulator fidyah puasa
 - Tanya jawab seputar haid, nifas & istihadhah (tanpa internet), kaidah fikih, dan contoh kasus
 - Bagikan hasil lengkap (teks dan gambar dengan tabel hari) untuk konsultasi
+- Perkiraan haid berikutnya di kalender, dengan pengingat menjelang haid dan bila haid telat
 - Pengingat mandi wajib dan qadha puasa
-- Foto sendiri di Beranda
-- Pilihan warna tema: hijau, lavender, biru, mocha, dan kaca
+- Cadangan data, bisa otomatis ke Google Drive milikmu sendiri
+- Foto sendiri di Beranda dan pilihan warna tema
+- Komunitas WhatsApp untuk pengguna
 
-Satu kode untuk satu HP. Aktivasi butuh internet sekali saja; sesudahnya aplikasi bisa dipakai tanpa internet.
+## Mengaktifkan
+
+1. Buka aplikasinya. Kolom kode aktivasi langsung muncul.
+2. Masukkan kodemu (RSL-XXXX-XXXX-XXXX), lalu ketuk **Aktifkan**.
+
+Aktivasi butuh internet sekali saja; sesudahnya aplikasi bisa dipakai tanpa internet. Satu kode untuk satu HP, atau dua HP bila ditautkan ke akun Google di menu Premium.
 
 ## Cara memasang
 
@@ -57,7 +54,7 @@ Satu kode untuk satu HP. Aktivasi butuh internet sekali saja; sesudahnya aplikas
    ketuk **Setelan**, aktifkan **Izinkan dari sumber ini**, lalu kembali dan ketuk **Pasang**.
 4. Bila Google Play Protect bertanya, pilih **Tetap pasang** (aplikasi ini tidak ada di Play Store, jadi Google belum mengenalnya).
 
-Butuh Android 6 atau yang lebih baru.
+Butuh Android 7 atau yang lebih baru.
 
 **Memperbarui:** unduh APK terbaru dari link yang sama, lalu pasang seperti biasa. Tidak perlu menghapus aplikasi lama; catatanmu tetap aman.
 
@@ -65,9 +62,9 @@ Butuh Android 6 atau yang lebih baru.
 
 1. Buka [risalati-media.github.io/kalkulator-haid-nifas](https://risalati-media.github.io/kalkulator-haid-nifas/) di **Safari**.
 2. Ketuk tombol **Bagikan** (kotak dengan panah ke atas), pilih **Tambahkan ke Layar Utama**, lalu **Tambah**.
-3. Buka aplikasi dari ikon barunya. Setelah dibuka sekali, aplikasi bisa dipakai tanpa internet dan diperbarui sendiri.
+3. Buka aplikasi dari ikon barunya, lalu isi kodenya di situ (bukan di Safari). Setelah dibuka sekali, aplikasi bisa dipakai tanpa internet dan diperbarui sendiri.
 
-Di iPhone, pengingat tampil di dalam aplikasi (bukan notifikasi). Catatan di iPhone terpisah dari HP Android; pindahkan dengan kode cadangan di Pengaturan → Data.
+Di iPhone, pengingat tampil di dalam aplikasi (bukan notifikasi). Catatan di iPhone terpisah dari HP Android; pindahkan lewat Pengaturan → Cadangan data.
 
 ## Penulis
 
