@@ -31,7 +31,7 @@
     <img src="./ikon-192.png" alt="" />
     <div>
       <h1>Kebijakan Privasi</h1>
-      <p class="sub">Kalkulator Haid dan Nifas (Android dan versi web) · berlaku sejak 20 Desember 2026</p>
+      <p class="sub">Kalkulator Haid dan Nifas (Android dan versi web) · berlaku sejak 27 Desember 2026</p>
     </div>
   </header>
 
@@ -51,10 +51,10 @@
     <ul>
       <li>Fitur ini mati sampai kamu sendiri menghubungkan akun Google di Pengaturan, Cadangan data.</li>
       <li>Aplikasi hanya meminta dua izin Google: <b>drive.appdata</b> (menyimpan dan membaca berkas cadangan di folder khusus aplikasi ini di Google Drive-mu) dan <b>email</b> (menampilkan akun yang terhubung). Aplikasi tidak bisa melihat, mengubah, atau menghapus berkas Drive-mu yang lain.</li>
-      <li>Berkas cadangan dikirim langsung dari HP-mu ke Google Drive-mu, tanpa lewat server kami. Kami tidak menerima dan tidak menyimpan token akses atau isi cadanganmu.</li>
+      <li>Berkas cadangan dikirim langsung dari HP-mu ke Google Drive-mu, tanpa lewat server kami. Kami tidak menerima isi cadanganmu, dan token akses untuk cadangan tidak dikirim ke server kami. Masuk dengan Google untuk Premium berbeda dari cadangan ini dan dijelaskan di bagian 4.</li>
       <li>Isi cadangan: data pada bagian 1, kecuali status Premium.</li>
-      <li>Kamu bisa mematikannya kapan saja (Pengaturan, Cadangan data, Matikan cadangan otomatis), menghapus semua cadangan dari aplikasi, atau mencabut akses aplikasi di <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
-      <li>Penggunaan data dari Google API oleh aplikasi ini mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk ketentuan Limited Use. Data itu hanya dipakai untuk menyimpan dan memulihkan cadanganmu, tidak dipindahkan ke pihak lain, tidak dipakai untuk iklan, dan tidak dibaca manusia.</li>
+      <li>Kamu bisa mematikannya kapan saja (Pengaturan, Cadangan data, Matikan cadangan otomatis; di iPhone namanya Putuskan Google Drive), menghapus semua cadangan dari aplikasi, atau mencabut akses aplikasi di <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+      <li>Penggunaan data dari Google API oleh aplikasi ini mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk ketentuan Limited Use. Data cadangan hanya dipakai untuk menyimpan dan memulihkan cadanganmu, tidak dipindahkan ke pihak lain, tidak dipakai untuk iklan, dan tidak dibaca manusia. ID akun dan email dari Masuk dengan Google hanya dipakai untuk Premium (bagian 4), bukan untuk iklan.</li>
     </ul>
   </section>
 
@@ -66,9 +66,12 @@
   <section>
     <h2>4. Data yang dikirim ke server kami</h2>
     <ul>
-      <li><b>Aktivasi Premium:</b> kode aktivasi dan ID perangkat yang disamarkan, untuk memastikan satu kode dipakai di satu HP. Pemeriksaan ulang berkala mengirim data yang sama.</li>
-      <li><b>Kritik, saran, dan pertanyaan:</b> hanya bila kamu sendiri mengirimnya, berupa tulisanmu, nama dan nomor WhatsApp bila kamu isi, versi aplikasi, dan ID acak untuk mengambil jawaban. Catatan darah tidak ikut terkirim.</li>
+      <li><b>Aktivasi Premium:</b> kode aktivasi dan ID perangkat yang disamarkan, untuk memastikan satu kode dipakai di satu HP, atau paling banyak di 2 HP bila kodenya ditautkan ke akun Google. Server menyimpan keduanya beserta waktu aktivasinya. Pemeriksaan ulang berkala mengirim data yang sama.</li>
+      <li><b>Masuk dengan Google dan menautkan akun (pilihan):</b> aplikasi mengirim token akses Google dan ID perangkat yang disamarkan; saat menautkan, kode aktivasimu juga dikirim. Server memeriksa token itu ke Google untuk memastikan akunmu, dan tidak menyimpan token itu. Email akunmu dicocokkan dengan kode yang sudah tertaut atau email pembelian. Bila kodenya ada, atau kamu menautkan kode, server menyimpan ID akun Google dan emailmu bersama kode itu, supaya Premium bisa dibuka di HP lain tanpa mengetik kode.</li>
+      <li><b>Komunitas WhatsApp:</b> hanya bila kamu mengetuk Buka WhatsApp, kode aktivasi dan ID perangkat yang disamarkan dikirim untuk mengambil tautan undangannya. Sesudah bergabung, nomormu bisa terlihat anggota lain.</li>
+      <li><b>Kritik, saran, dan pertanyaan:</b> hanya bila kamu sendiri mengirimnya, berupa tulisanmu, nama dan nomor WhatsApp bila kamu isi, versi aplikasi, keterangan apakah Premium aktif, dan ID acak untuk mengambil jawaban. Catatan darah tidak ikut terkirim.</li>
       <li><b>Cek pembaruan:</b> aplikasi menanyakan versi terbaru ke GitHub tanpa mengirim data pribadi.</li>
+      <li><b>Pembatas percobaan:</b> server mencatat alamat internet (IP) dan ID pengirim permintaan untuk mencegah penyalahgunaan. Catatan ini dihapus otomatis sekitar 2 hari sesudah permintaan terakhir.</li>
     </ul>
     <p>Aplikasi tidak memasang iklan, pelacak, atau alat analitik.</p>
   </section>
